@@ -1,0 +1,52 @@
+{
+  "data": {
+    "list": [
+      {
+        "type": "listing",
+        "cryptoId": 1027,
+        "tokenSymbol": "ETH",
+        "tokenName": "Ethereum",
+        "slug": "ethereum",
+        "priceUsd": 3400.5,
+        "pricePercentageChange1h": 1.2,
+        "pricePercentageChange24h": 4.1,
+        "volume24h": 15000000000,
+        "marketCap": 400000000000
+      },
+      {
+        "type": "listing",
+        "cryptoId": 29270,
+        "tokenSymbol": "AERO",
+        "tokenName": "Aerodrome Finance",
+        "slug": "aerodrome-finance",
+        "priceUsd": 1.15,
+        "pricePercentageChange1h": 2.5,
+        "pricePercentageChange24h": 8,
+        "volume24h": 95000000,
+        "marketCap": 900000000
+      },
+      {
+        "type": "listing",
+        "cryptoId": 99901,
+        "tokenSymbol": "NVDAon",
+        "tokenName": "NVIDIA Tokenized",
+        "slug": "nvidia-tokenized-stock-ondo",
+        "priceUsd": 140
+      },
+      {
+        "type": "dex",
+        "cryptoId": null,
+        "tokenSymbol": "DEXONLY",
+        "tokenName": "Dex Only",
+        "slug": "dex-only"
+      },
+      {
+        "type": "listing",
+        "cryptoId": 825,
+        "tokenSymbol": "USDT",
+        "tokenName": "Tether",
+        "slug": "tether"
+      }
+    ]
+  }
+}

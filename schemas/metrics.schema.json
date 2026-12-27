@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PostMetricsSnapshot",
+  "type": "object",
+  "required": [
+    "post_id",
+    "permalink",
+    "impressions",
+    "likes",
+    "comments",
+    "reposts",
+    "engagement_rate",
+    "primary_cashtag_resolution"
+  ],
+  "properties": {
+    "post_id": {
+      "type": "string"
+    },
+    "permalink": {
+      "type": "string",
+      "format": "uri"
+    },
+    "impressions": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "likes": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "comments": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "reposts": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "engagement_rate": {
+      "type": "number",
+      "minimum": 0
+    },
+    "currencies": {
+      "type": "array"
+    },
+    "stock_rwa_links": {
+      "type": "array"
+    },
+    "topics": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "primary_cashtag_resolution": {
+      "enum": [
+        "ok",
+        "stock_rwa",
+        "unlinked",
+        "unknown"
+      ]
+    },
+    "measured_at_utc": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

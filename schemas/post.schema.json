@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "QueuedPost",
+  "type": "object",
+  "required": [
+    "id",
+    "status",
+    "symbol",
+    "side",
+    "slot_type",
+    "language",
+    "body_path",
+    "images",
+    "scheduled_at"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "pending",
+        "published",
+        "cancelled"
+      ]
+    },
+    "symbol": {
+      "type": "string"
+    },
+    "side": {
+      "enum": [
+        "bullish",
+        "bearish"
+      ]
+    },
+    "slot_type": {
+      "enum": [
+        "streak",
+        "pr"
+      ]
+    },
+    "language": {
+      "type": "string"
+    },
+    "body_path": {
+      "type": "string"
+    },
+    "images": {
+      "type": "array",
+      "maxItems": 4,
+      "items": {
+        "type": "string"
+      }
+    },
+    "scheduled_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "permalink": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "published_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}

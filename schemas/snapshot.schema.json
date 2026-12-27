@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RadarSnapshot",
+  "type": "object",
+  "required": [
+    "generated_utc",
+    "intervals",
+    "candidates",
+    "skipped_dead_rooms",
+    "tokens"
+  ],
+  "properties": {
+    "generated_utc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "intervals": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "1h",
+          "4h",
+          "24h"
+        ]
+      }
+    },
+    "candidates": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "skipped_dead_rooms": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "tokens": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "cmc_id",
+          "symbol",
+          "slug",
+          "boards",
+          "topic_url",
+          "heat_score"
+        ],
+        "properties": {
+          "cmc_id": {
+            "type": "integer"
+          },
+          "symbol": {
+            "type": "string"
+          },
+          "name": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "slug": {
+            "type": "string"
+          },
+          "boards": {
+            "type": "object"
+          },
+          "topic_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "cashtag_collision": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "heat_score": {
+            "type": "number"
+          },
+          "community": {
+            "type": "object",
+            "properties": {
+              "sample_posts": {
+                "type": "integer"
+              },
+              "posts_6h": {
+                "type": "integer"
+              },
+              "impressions_sum": {
+                "type": "integer"
+              },
+              "impressions_max": {
+                "type": "integer"
+              },
+              "is_active": {
+                "type": "boolean"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

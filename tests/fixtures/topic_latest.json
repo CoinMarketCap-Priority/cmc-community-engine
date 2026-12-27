@@ -1,0 +1,16 @@
+{
+  "data": {
+    "tweetDTOList": [
+      {
+        "gravityId": "1",
+        "postTime": "1800000000000",
+        "impressionCount": "4200"
+      },
+      {
+        "gravityId": "2",
+        "postTime": "1799996400000",
+        "impressionCount": "3100"
+      }
+    ]
+  }
+}
